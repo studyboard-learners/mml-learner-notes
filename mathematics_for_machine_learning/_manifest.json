@@ -1,6 +1,6 @@
 {
   "title": "Mathematics for Machine Learning",
-  "publishedAt": 1797635091451,
+  "publishedAt": 1797636317450,
   "sections": [
     {
       "title": "📋 Overview",
@@ -53,8 +53,14 @@
     {
       "title": "2.8 Affine Spaces",
       "path": "mathematics_for_machine_learning/28_affine_spaces.md",
-      "noteCount": 6,
-      "imageCount": 3
+      "noteCount": 10,
+      "imageCount": 8
+    },
+    {
+      "title": "3.1 Norms",
+      "path": "mathematics_for_machine_learning/31_norms.md",
+      "noteCount": 1,
+      "imageCount": 0
     },
     {
       "title": "1. Introduction and Motivation",
@@ -75,6 +81,6 @@
       "imageCount": 0
     }
   ],
-  "totalNotes": 54,
-  "totalImages": 30
+  "totalNotes": 59,
+  "totalImages": 35
 }
