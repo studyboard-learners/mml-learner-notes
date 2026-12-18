@@ -1,14 +1,80 @@
 {
   "title": "Mathematics for Machine Learning",
-  "publishedAt": 1797633478935,
+  "publishedAt": 1797635091451,
   "sections": [
     {
       "title": "📋 Overview",
       "path": "mathematics_for_machine_learning/_overview.md",
       "noteCount": 1,
       "imageCount": 1
+    },
+    {
+      "title": "2.1 Hệ phương trình tuyến tính",
+      "path": "mathematics_for_machine_learning/21_h_phng_trnh_tuyn_tnh.md",
+      "noteCount": 6,
+      "imageCount": 3
+    },
+    {
+      "title": "2.2 Matrices",
+      "path": "mathematics_for_machine_learning/22_matrices.md",
+      "noteCount": 5,
+      "imageCount": 3
+    },
+    {
+      "title": "2.3 Giải hệ phương trình tuyến tính",
+      "path": "mathematics_for_machine_learning/23_gii_h_phng_trnh_tuyn_tnh.md",
+      "noteCount": 6,
+      "imageCount": 3
+    },
+    {
+      "title": "2.4 Vector Spaces",
+      "path": "mathematics_for_machine_learning/24_vector_spaces.md",
+      "noteCount": 6,
+      "imageCount": 4
+    },
+    {
+      "title": "2.5 Linear Independence",
+      "path": "mathematics_for_machine_learning/25_linear_independence.md",
+      "noteCount": 5,
+      "imageCount": 2
+    },
+    {
+      "title": "2.6 Basis và Rank",
+      "path": "mathematics_for_machine_learning/26_basis_v_rank.md",
+      "noteCount": 6,
+      "imageCount": 4
+    },
+    {
+      "title": "2.7 Linear Mappings",
+      "path": "mathematics_for_machine_learning/27_linear_mappings.md",
+      "noteCount": 5,
+      "imageCount": 3
+    },
+    {
+      "title": "2.8 Affine Spaces",
+      "path": "mathematics_for_machine_learning/28_affine_spaces.md",
+      "noteCount": 6,
+      "imageCount": 3
+    },
+    {
+      "title": "1. Introduction and Motivation",
+      "path": "mathematics_for_machine_learning/1_introduction_and_motivation.md",
+      "noteCount": 6,
+      "imageCount": 3
+    },
+    {
+      "title": "Linear combination và nghiệm tầm thường",
+      "path": "mathematics_for_machine_learning/linear_combination_v_nghim_tm_thng.md",
+      "noteCount": 1,
+      "imageCount": 1
+    },
+    {
+      "title": "Định nghĩa linearly dependent / independent",
+      "path": "mathematics_for_machine_learning/nh_ngha_linearly_dependent_independent.md",
+      "noteCount": 1,
+      "imageCount": 0
     }
   ],
-  "totalNotes": 1,
-  "totalImages": 1
+  "totalNotes": 54,
+  "totalImages": 30
 }
