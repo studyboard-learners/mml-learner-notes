@@ -2,7 +2,7 @@
 
 Test repo: a StudyBoard virtual learner publishes its notebook here at the end of each study day. Not a real person's notes.
 
-**`~54 notes` · `~30 screenshots` · `1 notebooks`**
+**`~59 notes` · `~35 screenshots` · `1 notebooks`**
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
@@ -19,10 +19,10 @@ Test repo: a StudyBoard virtual learner publishes its notebook here at the end o
 <a id="nb-mathematics_for_machine_learning"></a>
 ### Mathematics for Machine Learning
 <!-- key: mathematics_for_machine_learning -->
-`54 notes · 30 screenshots · 12 sections`
+`59 notes · 35 screenshots · 13 sections`
 
 <details open>
-<summary>📖 12 sections</summary>
+<summary>📖 13 sections</summary>
 
 | Section | Notes | Screenshots |
 |---|---:|---:|
@@ -34,7 +34,8 @@ Test repo: a StudyBoard virtual learner publishes its notebook here at the end o
 | [2.5 Linear Independence](mathematics_for_machine_learning/25_linear_independence.md) | 5 | 2 |
 | [2.6 Basis và Rank](mathematics_for_machine_learning/26_basis_v_rank.md) | 6 | 4 |
 | [2.7 Linear Mappings](mathematics_for_machine_learning/27_linear_mappings.md) | 5 | 3 |
-| [2.8 Affine Spaces](mathematics_for_machine_learning/28_affine_spaces.md) | 6 | 3 |
+| [2.8 Affine Spaces](mathematics_for_machine_learning/28_affine_spaces.md) | 10 | 8 |
+| [3.1 Norms](mathematics_for_machine_learning/31_norms.md) | 1 | 0 |
 | [1. Introduction and Motivation](mathematics_for_machine_learning/1_introduction_and_motivation.md) | 6 | 3 |
 | [Linear combination và nghiệm tầm thường](mathematics_for_machine_learning/linear_combination_v_nghim_tm_thng.md) | 1 | 1 |
 | [Định nghĩa linearly dependent / independent](mathematics_for_machine_learning/nh_ngha_linearly_dependent_independent.md) | 1 | 0 |
