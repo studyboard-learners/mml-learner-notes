@@ -2,7 +2,7 @@
 
 Test repo: a StudyBoard virtual learner publishes its notebook here at the end of each study day. Not a real person's notes.
 
-**`~59 notes` · `~35 screenshots` · `1 notebooks`**
+**`~66 notes` · `~41 screenshots` · `2 notebooks`**
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
@@ -10,11 +10,28 @@ Test repo: a StudyBoard virtual learner publishes its notebook here at the end o
 
 | Group | Notebooks |
 |:---|:---|
-| 📂 Notebooks | [Mathematics for Machine Learning](#nb-mathematics_for_machine_learning) |
+| 📂 Notebooks | [Calculus Volume 1](#nb-calculus_volume_1)<br>[Mathematics for Machine Learning](#nb-mathematics_for_machine_learning) |
 
 <!-- studyboard-toc:end -->
 
 ## 📚 Syllabus / Mục lục
+
+<a id="nb-calculus_volume_1"></a>
+### Calculus Volume 1
+<!-- key: calculus_volume_1 -->
+`7 notes · 6 screenshots · 2 sections`
+
+<details open>
+<summary>📖 2 sections</summary>
+
+| Section | Notes | Screenshots |
+|---|---:|---:|
+| [📋 Overview](calculus_volume_1/_overview.md) | 1 | 1 |
+| [1.1 Review of Functions](calculus_volume_1/11_review_of_functions.md) | 6 | 5 |
+
+</details>
+
+<sub>[↑ Back to navigation](#top-nav)</sub>
 
 <a id="nb-mathematics_for_machine_learning"></a>
 ### Mathematics for Machine Learning
