@@ -1,0 +1,20 @@
+{
+  "title": "Calculus Volume 1",
+  "publishedAt": 1797637313894,
+  "sections": [
+    {
+      "title": "📋 Overview",
+      "path": "calculus_volume_1/_overview.md",
+      "noteCount": 1,
+      "imageCount": 1
+    },
+    {
+      "title": "1.1 Review of Functions",
+      "path": "calculus_volume_1/11_review_of_functions.md",
+      "noteCount": 6,
+      "imageCount": 5
+    }
+  ],
+  "totalNotes": 7,
+  "totalImages": 6
+}
