@@ -1,6 +1,6 @@
 # 2.6 Basis và Rank
 
-📊 **Progress:** `6` Notes | `4` Screenshots | `2` AI Reviews
+📊 **Progress:** `6` Notes | `4` Screenshots | `3` AI Reviews
 
 ---
 
@@ -61,6 +61,21 @@
 
 > [!NOTE]
 > Chỗ này mình thấy hay: sách bảo span\[\[0 1\]\] chỉ có dimension 1 dù vector có 2 số. Dimension là số hướng độc lập, tức số basis vector. Nên một đường thẳng đi qua gốc trong R2 là subspace 1 chiều. Nếu U là subspace của V thì dim(U) ≤ dim(V), và bằng nhau khi U = V.
+>
+> Bổ sung (bài 3.1): norm cho mình một cách đo "độ lớn" của vector, còn dimension chỉ đếm số chiều; vector \[3 -4\] có dimension 2 nhưng ∥x∥1 = 7.
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> The note demonstrates a solid conceptual grasp of dimension, basis, and subspaces in vector spaces, correctly connecting the algebraic definition to geometric intuition.
+>
+> **✓ Strengths**
+> - Correctly distinguishes between the dimension of ambient space (vector component count) and the dimension of a subspace (basis size).
+> - Accurately identifies a line passing through the origin in R^2 as a 1-dimensional subspace.
+> - Correctly articulates the subspace dimension inequality and the condition under which dimensions coincide in finite-dimensional spaces.
+>
+> **💡 Deeper notes**
+> - The property that dim(U) = dim(V) implies U = V holds strictly for finite-dimensional vector spaces; in infinite-dimensional spaces, a proper subspace can have the same dimension as the whole space.
 
 **🔗 See also:** [Subspace: 3 điều kiện cần kiểm tra](./24_vector_spaces.md#node-58ksh9y)
 
