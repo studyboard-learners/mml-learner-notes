@@ -25,6 +25,8 @@
 > [!NOTE]
 > Hôm nay học group, vector space và subspace. Cảm giác hơi trừu tượng vì nhiều định nghĩa, nhưng đây là nền cho basis, rank và dimensionality reduction ở các mục sau.
 
+**🔗 See also:** [Định nghĩa norm: 3 tính chất](./28_affine_spaces.md#node-dwpjau2)
+
 <br>
 
 <a id="node-pu1hano"></a>
