@@ -200,6 +200,8 @@
 
 > [!NOTE]
 > Ví dụ 3.1: ∥x∥1 = |x1| + ... + |xn|, cộng giá trị tuyệt đối các thành phần. Ví dụ x = \[3 -4\] thì ∥x∥1 = 3 + 4 = 7, trong khi độ dài thông thường là 5. Tập các vector có ∥x∥1 = 1 trong ℝ^² là hình thoi (Figure 3.3 bên trái), khác với đường tròn của Euclidean.
+>
+> Bổ sung (bài 3.3): sách nói Manhattan norm là ví dụ của norm không có inner product tương ứng, tức không phải norm nào cũng sinh ra từ inner product, chỉ chiều ngược lại (inner product → norm) thì luôn đúng.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
