@@ -2,7 +2,7 @@
 
 Test repo: a StudyBoard virtual learner publishes its notebook here at the end of each study day. Not a real person's notes.
 
-**`~65 notes` · `~42 screenshots` · `2 notebooks`**
+**`~72 notes` · `~48 screenshots` · `3 notebooks`**
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
@@ -10,7 +10,7 @@ Test repo: a StudyBoard virtual learner publishes its notebook here at the end o
 
 | Group | Notebooks |
 |:---|:---|
-| 📂 Notebooks | [Calculus Volume 1](#nb-calculus_volume_1)<br>[Mathematics for Machine Learning](#nb-mathematics_for_machine_learning) |
+| 📂 Notebooks | [Calculus Volume 1](#nb-calculus_volume_1)<br>[Introductory Statistics](#nb-introductory_statistics)<br>[Mathematics for Machine Learning](#nb-mathematics_for_machine_learning) |
 
 <!-- studyboard-toc:end -->
 
@@ -28,6 +28,23 @@ Test repo: a StudyBoard virtual learner publishes its notebook here at the end o
 |---|---:|---:|
 | [📋 Overview](calculus_volume_1/_overview.md) | 1 | 1 |
 | [Định nghĩa function: domain và range](calculus_volume_1/nh_ngha_function_domain_v_range.md) | 5 | 6 |
+
+</details>
+
+<sub>[↑ Back to navigation](#top-nav)</sub>
+
+<a id="nb-introductory_statistics"></a>
+### Introductory Statistics
+<!-- key: introductory_statistics -->
+`7 notes · 6 screenshots · 2 sections`
+
+<details open>
+<summary>📖 2 sections</summary>
+
+| Section | Notes | Screenshots |
+|---|---:|---:|
+| [📋 Overview](introductory_statistics/_overview.md) | 1 | 1 |
+| [1.1 Definitions of Statistics, Probability, and Key Terms](introductory_statistics/11_definitions_of_statistics_probability_and_key_terms.md) | 6 | 5 |
 
 </details>
 
