@@ -1,6 +1,6 @@
 # 2.2 Matrices
 
-📊 **Progress:** `5` Notes | `3` Screenshots | `2` AI Reviews
+📊 **Progress:** `4` Notes | `3` Screenshots | `1` AI Reviews
 
 ---
 
@@ -8,15 +8,14 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**4 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
 | # | Ghi chú |
 |:-:|:--|
 | 1 | [Matrix Multiplication and Dimensions](#node-8gh559y) |
 | 2 | [AB khác BA](#node-awb3ckl) |
 | 3 | [Inverse và điều kiện $a_{11}a_{22}-a_{12}a_{21}\neq 0$](#node-c0jcrpt) |
-| 4 | [Ma trận A của inner product và Định nghĩa 3.4](#node-uazv5mg) |
-| 5 | [$A\mathbf{x}=\mathbf{b}$ là tổ hợp các cột của $A$](#node-6som0vo) |
+| 4 | [$A\mathbf{x}=\mathbf{b}$ là tổ hợp các cột của $A$](#node-6som0vo) |
 
 ---
 
@@ -74,31 +73,7 @@
 > [!NOTE]
 > Với $A\in\mathbb{R}^{2\times 2}$, $A^{-1} = \frac{1}{a_{11}a_{22}-a_{12}a_{21}}\begin{bmatrix}a_{22}&-a_{12}\\-a_{21}&a_{11}\end{bmatrix}$, chỉ tồn tại khi mẫu khác 0. Ví dụ $\begin{bmatrix}1&2\\2&4\end{bmatrix}$ có $1\cdot4-2\cdot2=0$ nên singular. Chỗ này mình chưa chắc: sách bảo mẫu số là determinant, sẽ học ở mục 4.1. Ngoài ra $(AB)^{-1}=B^{-1}A^{-1}$ đảo thứ tự, và $(A+B)^{-1}\neq A^{-1}+B^{-1}$.
 
-**🔗 See also:** [Ba kết cục: vô nghiệm, một nghiệm, vô số nghiệm](./21_h_phng_trnh_tuyn_tnh.md#node-3okju6b) · [Ma trận A của inner product và Định nghĩa 3.4](#node-uazv5mg) · [Tìm inverse bằng Gaussian elimination](./23_gii_h_phng_trnh_tuyn_tnh.md#node-egta9ws) · [General linear group và ma trận khả nghịch](./24_vector_spaces.md#node-5gzn30p) · [Rank: cột độc lập = hàng độc lập](./26_basis_v_rank.md#node-bgegojs) · [Basis change: Ã = T⁻¹ A S](./27_linear_mappings.md#node-99pesn7)
-
-<br>
-
-<a id="node-uazv5mg"></a>
-
-## Ma trận A của inner product và Định nghĩa 3.4
-
-> [!NOTE]
-> $A^\top$ có $b_{ij}=a_{ji}$, tức là cột của $A$ thành hàng của $A^\top$. Nếu $A\in\mathbb{R}^{2\times 3}$ thì $A^\top\in\mathbb{R}^{3\times 2}$. Quy tắc $(AB)^\top = B^\top A^\top$ cũng đảo thứ tự giống inverse. Symmetric: $A=A^\top$, chỉ có ma trận vuông mới đối xứng được. Tổng hai ma trận đối xứng vẫn đối xứng, còn tích thì thường không.
-
-> [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
->
-> Ghi chú rất chính xác, súc tích và nắm vững các tính chất cốt lõi của phép chuyển vị cũng như ma trận đối xứng.
->
-> **✓ Strengths**
-> - Định nghĩa chuyển vị và sự biến đổi số chiều được giải thích rõ ràng, chính xác.
-> - Liên hệ tốt quy tắc đảo thứ tự của phép nhân chuyển vị với phép nghịch đảo.
-> - Nắm chắc các tính chất đại số cơ bản của ma trận đối xứng đối với phép cộng và phép nhân.
->
-> **💡 Deeper notes**
-> - Tích của hai ma trận đối xứng A và B sẽ đối xứng khi và chỉ khi chúng giao hoán với nhau (tức AB = BA).
-
-**🔗 See also:** [Inverse và điều kiện $a_{11}a_{22}-a_{12}a_{21}\neq 0$](#node-c0jcrpt)
+**🔗 See also:** [Ba kết cục: vô nghiệm, một nghiệm, vô số nghiệm](./21_h_phng_trnh_tuyn_tnh.md#node-3okju6b) · [Tìm inverse bằng Gaussian elimination](./23_gii_h_phng_trnh_tuyn_tnh.md#node-egta9ws) · [General linear group và ma trận khả nghịch](./24_vector_spaces.md#node-5gzn30p) · [Rank: cột độc lập = hàng độc lập](./26_basis_v_rank.md#node-bgegojs) · [Basis change: Ã = T⁻¹ A S](./27_linear_mappings.md#node-99pesn7)
 
 <br>
 
