@@ -1,0 +1,20 @@
+{
+  "title": "Mathematics for Machine Learning",
+  "publishedAt": 1797722486933,
+  "sections": [
+    {
+      "title": "📋 Overview",
+      "path": "mathematics_for_machine_learning/_overview.md",
+      "noteCount": 1,
+      "imageCount": 1
+    },
+    {
+      "title": "1 Introduction and Motivation",
+      "path": "mathematics_for_machine_learning/1_introduction_and_motivation.md",
+      "noteCount": 4,
+      "imageCount": 4
+    }
+  ],
+  "totalNotes": 5,
+  "totalImages": 5
+}
