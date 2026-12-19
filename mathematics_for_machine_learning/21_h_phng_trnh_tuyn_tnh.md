@@ -70,7 +70,7 @@
 > **💡 Deeper notes**
 > - A system with fewer equations than unknowns ($m < n$) is called underdetermined. Its solution set can either be empty (no solution) or infinite, but it can never have a unique solution. It is guaranteed to have infinitely many solutions only when it is known to be consistent (e.g., homogeneous systems $Ax = 0$, where the trivial solution $x=0$ always exists).
 
-**🔗 See also:** [Nhìn hình học: các đường cắt nhau](#node-giqbbz3) · [Liên hệ với regression](#node-psz61p6) · [Inverse và điều kiện $a_{11}a_{22}-a_{12}a_{21}\neq 0$](./22_matrices.md#node-c0jcrpt) · [Nghiệm riêng + nghiệm của $A\mathbf{x}=\mathbf{0}$](./23_gii_h_phng_trnh_tuyn_tnh.md#node-6il31ng) · [Biến cơ bản, biến tự do và điều kiện có nghiệm](./23_gii_h_phng_trnh_tuyn_tnh.md#node-cejqigq)
+**🔗 See also:** [Nhìn hình học: các đường cắt nhau](#node-giqbbz3) · [Liên hệ với regression](#node-psz61p6) · [Inverse và điều kiện $a_{11}a_{22}-a_{12}a_{21}\neq 0$](./22_matrices.md#node-c0jcrpt) · [Nghiệm riêng + nghiệm của $A\mathbf{x}=\mathbf{0}$](./23_gii_h_phng_trnh_tuyn_tnh.md#node-6il31ng) · [Biến cơ bản, biến tự do và điều kiện có nghiệm](./23_gii_h_phng_trnh_tuyn_tnh.md#node-cejqigq) · [Zeros, y-intercept và vertical line test *(Calculus Volume 1)*](../calculus_volume_1/nh_ngha_function_domain_v_range.md#node-u3inlr2)
 
 <br>
 
