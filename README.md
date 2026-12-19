@@ -2,7 +2,7 @@
 
 Test repo: a StudyBoard virtual learner publishes its notebook here at the end of each study day. Not a real person's notes.
 
-**`~79 notes` · `~55 screenshots` · `3 notebooks`**
+**`~78 notes` · `~55 screenshots` · `3 notebooks`**
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
@@ -53,7 +53,7 @@ Test repo: a StudyBoard virtual learner publishes its notebook here at the end o
 <a id="nb-mathematics_for_machine_learning"></a>
 ### Mathematics for Machine Learning
 <!-- key: mathematics_for_machine_learning -->
-`66 notes · 42 screenshots · 16 sections`
+`65 notes · 42 screenshots · 16 sections`
 
 <details open>
 <summary>📖 16 sections</summary>
@@ -62,7 +62,7 @@ Test repo: a StudyBoard virtual learner publishes its notebook here at the end o
 |---|---:|---:|
 | [📋 Overview](mathematics_for_machine_learning/_overview.md) | 1 | 1 |
 | [2.1 Hệ phương trình tuyến tính](mathematics_for_machine_learning/21_h_phng_trnh_tuyn_tnh.md) | 6 | 3 |
-| [2.2 Matrices](mathematics_for_machine_learning/22_matrices.md) | 5 | 3 |
+| [2.2 Matrices](mathematics_for_machine_learning/22_matrices.md) | 4 | 3 |
 | [2.3 Giải hệ phương trình tuyến tính](mathematics_for_machine_learning/23_gii_h_phng_trnh_tuyn_tnh.md) | 6 | 3 |
 | [2.4 Vector Spaces](mathematics_for_machine_learning/24_vector_spaces.md) | 6 | 4 |
 | [2.5 Linear Independence](mathematics_for_machine_learning/25_linear_independence.md) | 5 | 2 |
