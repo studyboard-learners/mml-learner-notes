@@ -129,7 +129,7 @@
 > **💡 Deeper notes**
 > - While the codomain is formally defined over real numbers ℝ, the positive definiteness axiom ensures that norm values always lie in the non-negative reals [0, ∞).
 
-**🔗 See also:** [2.4 Vector Spaces](./24_vector_spaces.md#node-bpre9wn)
+**🔗 See also:** [2.4 Vector Spaces](./24_vector_spaces.md#node-bpre9wn) · [Natural domain và interval notation *(Calculus Volume 1)*](../calculus_volume_1/nh_ngha_function_domain_v_range.md#node-t17545m) · [Piecewise function và ví dụ 1.1 *(Calculus Volume 1)*](../calculus_volume_1/nh_ngha_function_domain_v_range.md#node-rztc9vj)
 
 <br>
 
