@@ -80,6 +80,8 @@
 > **💡 Deeper notes**
 > - A model with higher training error (such as a lower-degree polynomial or a regularized model) often generalizes much better than an overly complex model that interpolates all training points.
 
+**🔗 See also:** [Probability và luật số lớn *(Introductory Statistics)*](../introductory_statistics/11_definitions_of_statistics_probability_and_key_terms.md#node-4m4ykmr) · [Population, sample, parameter, statistic *(Introductory Statistics)*](../introductory_statistics/11_definitions_of_statistics_probability_and_key_terms.md#node-enfuixu)
+
 <br>
 
 <a id="node-nxenxc0"></a>
@@ -100,7 +102,7 @@
 > [!NOTE]
 > Cả hai đều có input $\mathbf{x}$ và nhãn $y$. Regression có $y \in \mathbb{R}$ (giá nhà, nhiệt độ), còn classification có $y$ là số nguyên, ví dụ $0$ hoặc $1$ cho mail spam hay không. Dimensionality reduction và density estimation thì không có nhãn. Chỗ mình chưa chắc là vì sao sách bảo nhãn nguyên cần 'special care'. Chắc vì dự đoán $2.7$ thì không có nghĩa là lớp nào.
 
-**🔗 See also:** [Bản đồ Part I và Part II](#node-nxenxc0) · [Liên hệ với regression](./21_h_phng_trnh_tuyn_tnh.md#node-psz61p6)
+**🔗 See also:** [Bản đồ Part I và Part II](#node-nxenxc0) · [Liên hệ với regression](./21_h_phng_trnh_tuyn_tnh.md#node-psz61p6) · [Variable: numerical và categorical *(Introductory Statistics)*](../introductory_statistics/11_definitions_of_statistics_probability_and_key_terms.md#node-x84dkja)
 
 <br>
 
