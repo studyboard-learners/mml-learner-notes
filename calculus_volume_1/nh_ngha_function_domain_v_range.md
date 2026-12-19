@@ -108,7 +108,7 @@
 
 <p align="center"><kbd><img src="assets/satqj46ftno.png" width="80%"></kbd></p>
 
-<p align="center"><kbd><img src="assets/ndh7c.png" width="80%"></kbd></p>
+<p align="center"><kbd><img src="assets/94ld1oa2awj.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Zeros là các x để f(x) = 0, tức chỗ đồ thị cắt trục x. Ví dụ f(x) = -4x + 2 có zero tại x = 1/2 và y-intercept là (0, 2). Vertical line test: mọi đường thẳng đứng cắt đồ thị nhiều nhất một lần thì mới là function. Sửa lại: trước mình nghĩ hàm nào cũng có ít nhất một zero, nhưng không đúng. Đồ thị có thể không bao giờ cắt trục x, ví dụ f(x) = x^2 + ¹, f(x) = e^ξ hay hàm hằng f(x) = ² đều không có zero. Hàm bậc nhất f(x) = -4x + 2 có zero chỉ vì nó là đường thẳng nghiêng, còn đường nằm ngang y = c với c ≠ 0 thì không cắt trục x.
@@ -139,7 +139,9 @@
 > [!NOTE]
 > Ở ví dụ 1.2, để chứng minh range của f(x) = (x - 4)^² + 5 là y ≥ 5, sách đặt f(x) = y rồi giải ngược ra x = 4 ± √(y - 5). Vì y ≥ 5 nên căn có nghĩa, tức mỗi y trong tập đó đều có x tương ứng. Với 3/(x - 2) thì domain bỏ x = 2 và range bỏ y = 0. Mình thấy cách này giống giải hệ ngược: cho y, tìm x, như giải Axbold
 >
->  = 𝐛 để xem 𝐛 có nằm trong image không.
+> = 𝐛 để xem 𝐛 có nằm trong image không.
+>
+> Bổ sung (bài 1.2): với quadratic f(x) = a x² + bx + c, dấu của a cho biết parabola mở lên hay xuống, nên range có cận dưới (a &gt; 0) hoặc cận trên (a &lt; 0) tại đỉnh.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
