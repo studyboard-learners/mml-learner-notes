@@ -1,0 +1,20 @@
+{
+  "title": "Introductory Statistics",
+  "publishedAt": 1797648734329,
+  "sections": [
+    {
+      "title": "📋 Overview",
+      "path": "introductory_statistics/_overview.md",
+      "noteCount": 1,
+      "imageCount": 1
+    },
+    {
+      "title": "1.1 Definitions of Statistics, Probability, and Key Terms",
+      "path": "introductory_statistics/11_definitions_of_statistics_probability_and_key_terms.md",
+      "noteCount": 6,
+      "imageCount": 5
+    }
+  ],
+  "totalNotes": 7,
+  "totalImages": 6
+}
