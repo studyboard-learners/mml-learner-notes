@@ -1,6 +1,6 @@
 {
   "title": "Calculus Volume 1",
-  "publishedAt": 1797639076417,
+  "publishedAt": 1797644611630,
   "sections": [
     {
       "title": "📋 Overview",
@@ -9,12 +9,12 @@
       "imageCount": 1
     },
     {
-      "title": "1.1 Review of Functions",
-      "path": "calculus_volume_1/11_review_of_functions.md",
-      "noteCount": 6,
-      "imageCount": 5
+      "title": "Định nghĩa function: domain và range",
+      "path": "calculus_volume_1/nh_ngha_function_domain_v_range.md",
+      "noteCount": 5,
+      "imageCount": 6
     }
   ],
-  "totalNotes": 7,
-  "totalImages": 6
+  "totalNotes": 6,
+  "totalImages": 7
 }
