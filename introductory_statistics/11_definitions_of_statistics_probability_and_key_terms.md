@@ -58,6 +58,8 @@
 
 > [!NOTE]
 > Tung đồng xu công bằng 4 lần chưa chắc ra 2 sấp 2 ngửa, nhưng tung 4000 lần thì tỉ lệ ngửa sẽ gần 1/2. Sách kể Pearson tung 24000 lần ra 12012 ngửa, tức 12012/24000 ≈ 0,5005. Mình hiểu là càng tung nhiều thì tỉ lệ càng chắc chắn bằng đúng 0,5, nên nếu đã ra 3 sấp liên tiếp thì lần sau nhiều khả năng ra ngửa để cân bằng lại.
+>
+> Bổ sung (bài 1.2): sample size càng lớn thì sampling error càng nhỏ, đúng tinh thần luật số lớn, nhưng sample lớn mà chọn lệch (call-in survey) vẫn bias.
 
 > [!TIP]
 > 🤖 **AI Check** — 🔴 Critical issues — ❌ **35/100** · ✗ Fix first
