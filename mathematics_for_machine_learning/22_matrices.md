@@ -1,6 +1,6 @@
 # 2.2 Matrices
 
-📊 **Progress:** `5` Notes | `3` Screenshots | `1` AI Reviews
+📊 **Progress:** `5` Notes | `3` Screenshots | `2` AI Reviews
 
 ---
 
@@ -84,6 +84,19 @@
 
 > [!NOTE]
 > $A^\top$ có $b_{ij}=a_{ji}$, tức là cột của $A$ thành hàng của $A^\top$. Nếu $A\in\mathbb{R}^{2\times 3}$ thì $A^\top\in\mathbb{R}^{3\times 2}$. Quy tắc $(AB)^\top = B^\top A^\top$ cũng đảo thứ tự giống inverse. Symmetric: $A=A^\top$, chỉ có ma trận vuông mới đối xứng được. Tổng hai ma trận đối xứng vẫn đối xứng, còn tích thì thường không.
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú rất chính xác, súc tích và nắm vững các tính chất cốt lõi của phép chuyển vị cũng như ma trận đối xứng.
+>
+> **✓ Strengths**
+> - Định nghĩa chuyển vị và sự biến đổi số chiều được giải thích rõ ràng, chính xác.
+> - Liên hệ tốt quy tắc đảo thứ tự của phép nhân chuyển vị với phép nghịch đảo.
+> - Nắm chắc các tính chất đại số cơ bản của ma trận đối xứng đối với phép cộng và phép nhân.
+>
+> **💡 Deeper notes**
+> - Tích của hai ma trận đối xứng A và B sẽ đối xứng khi và chỉ khi chúng giao hoán với nhau (tức AB = BA).
 
 **🔗 See also:** [Inverse và điều kiện $a_{11}a_{22}-a_{12}a_{21}\neq 0$](#node-c0jcrpt)
 
