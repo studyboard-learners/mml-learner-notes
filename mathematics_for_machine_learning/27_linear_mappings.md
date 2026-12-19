@@ -60,7 +60,7 @@
 > **💡 Deeper notes**
 > - Note that the transformation matrix depends heavily on the chosen ordered bases B and C; changing either basis alters the resulting matrix representation.
 
-**🔗 See also:** [$A\mathbf{x}=\mathbf{b}$ là tổ hợp các cột của $A$](./22_matrices.md#node-6som0vo)
+**🔗 See also:** [$A\mathbf{x}=\mathbf{b}$ là tổ hợp các cột của $A$](./22_matrices.md#node-6som0vo) · [Định nghĩa function: domain và range *(Calculus Volume 1)*](../calculus_volume_1/nh_ngha_function_domain_v_range.md#node-ulin5p1)
 
 <br>
 
@@ -147,7 +147,7 @@
 > - The Rank-Nullity Theorem requires the domain V to be finite-dimensional.
 > - Equating Im(Φ) directly with the column span of A implicitly assumes that a basis has been chosen to represent Φ as a matrix.
 
-**🔗 See also:** [Nghiệm riêng + nghiệm của $A\mathbf{x}=\mathbf{0}$](./23_gii_h_phng_trnh_tuyn_tnh.md#node-6il31ng) · [Rank: cột độc lập = hàng độc lập](./26_basis_v_rank.md#node-bgegojs) · [Affine mapping và hyperplane](./28_affine_spaces.md#node-meevd9j)
+**🔗 See also:** [Nghiệm riêng + nghiệm của $A\mathbf{x}=\mathbf{0}$](./23_gii_h_phng_trnh_tuyn_tnh.md#node-6il31ng) · [Rank: cột độc lập = hàng độc lập](./26_basis_v_rank.md#node-bgegojs) · [Affine mapping và hyperplane](./28_affine_spaces.md#node-meevd9j) · [Tìm range bằng cách giải ngược x *(Calculus Volume 1)*](../calculus_volume_1/nh_ngha_function_domain_v_range.md#node-eu5f8mp)
 
 <br>
 
