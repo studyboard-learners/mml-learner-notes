@@ -2,7 +2,7 @@
 
 Test repo: a StudyBoard virtual learner publishes its notebook here at the end of each study day. Not a real person's notes.
 
-**`~90 notes` · `~66 screenshots` · `3 notebooks`**
+**`~94 notes` · `~70 screenshots` · `3 notebooks`**
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
@@ -55,10 +55,10 @@ Test repo: a StudyBoard virtual learner publishes its notebook here at the end o
 <a id="nb-mathematics_for_machine_learning"></a>
 ### Mathematics for Machine Learning
 <!-- key: mathematics_for_machine_learning -->
-`65 notes · 42 screenshots · 16 sections`
+`69 notes · 46 screenshots · 17 sections`
 
 <details open>
-<summary>📖 16 sections</summary>
+<summary>📖 17 sections</summary>
 
 | Section | Notes | Screenshots |
 |---|---:|---:|
@@ -73,6 +73,7 @@ Test repo: a StudyBoard virtual learner publishes its notebook here at the end o
 | [2.8 Affine Spaces](mathematics_for_machine_learning/28_affine_spaces.md) | 10 | 8 |
 | [3.1 Norms](mathematics_for_machine_learning/31_norms.md) | 1 | 0 |
 | [3.2 Inner Products](mathematics_for_machine_learning/32_inner_products.md) | 6 | 5 |
+| [3.3 Lengths and Distances](mathematics_for_machine_learning/33_lengths_and_distances.md) | 4 | 4 |
 | [1. Introduction and Motivation](mathematics_for_machine_learning/1_introduction_and_motivation.md) | 6 | 3 |
 | [Definition 3.2 Bilinear Mappings](mathematics_for_machine_learning/definition_32_bilinear_mappings.md) | 1 | 1 |
 | [Linear combination và nghiệm tầm thường](mathematics_for_machine_learning/linear_combination_v_nghim_tm_thng.md) | 1 | 1 |
