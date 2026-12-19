@@ -2,7 +2,7 @@
 
 Test repo: a StudyBoard virtual learner publishes its notebook here at the end of each study day. Not a real person's notes.
 
-**`~66 notes` · `~41 screenshots` · `2 notebooks`**
+**`~65 notes` · `~42 screenshots` · `2 notebooks`**
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
@@ -19,7 +19,7 @@ Test repo: a StudyBoard virtual learner publishes its notebook here at the end o
 <a id="nb-calculus_volume_1"></a>
 ### Calculus Volume 1
 <!-- key: calculus_volume_1 -->
-`7 notes · 6 screenshots · 2 sections`
+`6 notes · 7 screenshots · 2 sections`
 
 <details open>
 <summary>📖 2 sections</summary>
@@ -27,7 +27,7 @@ Test repo: a StudyBoard virtual learner publishes its notebook here at the end o
 | Section | Notes | Screenshots |
 |---|---:|---:|
 | [📋 Overview](calculus_volume_1/_overview.md) | 1 | 1 |
-| [1.1 Review of Functions](calculus_volume_1/11_review_of_functions.md) | 6 | 5 |
+| [Định nghĩa function: domain và range](calculus_volume_1/nh_ngha_function_domain_v_range.md) | 5 | 6 |
 
 </details>
 
