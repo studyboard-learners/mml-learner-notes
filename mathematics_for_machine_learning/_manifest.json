@@ -1,6 +1,6 @@
 {
   "title": "Mathematics for Machine Learning",
-  "publishedAt": 1797667120668,
+  "publishedAt": 1797721346366,
   "sections": [
     {
       "title": "📋 Overview",
@@ -69,6 +69,12 @@
       "imageCount": 5
     },
     {
+      "title": "3.3 Lengths and Distances",
+      "path": "mathematics_for_machine_learning/33_lengths_and_distances.md",
+      "noteCount": 4,
+      "imageCount": 4
+    },
+    {
       "title": "1. Introduction and Motivation",
       "path": "mathematics_for_machine_learning/1_introduction_and_motivation.md",
       "noteCount": 6,
@@ -99,6 +105,6 @@
       "imageCount": 1
     }
   ],
-  "totalNotes": 65,
-  "totalImages": 42
+  "totalNotes": 69,
+  "totalImages": 46
 }
