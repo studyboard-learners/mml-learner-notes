@@ -1,6 +1,6 @@
 {
   "title": "Calculus Volume 1",
-  "publishedAt": 1797644611630,
+  "publishedAt": 1797671952758,
   "sections": [
     {
       "title": "📋 Overview",
@@ -9,12 +9,18 @@
       "imageCount": 1
     },
     {
+      "title": "1.2 Basic Classes of Functions",
+      "path": "calculus_volume_1/12_basic_classes_of_functions.md",
+      "noteCount": 6,
+      "imageCount": 6
+    },
+    {
       "title": "Định nghĩa function: domain và range",
       "path": "calculus_volume_1/nh_ngha_function_domain_v_range.md",
       "noteCount": 5,
       "imageCount": 6
     }
   ],
-  "totalNotes": 6,
-  "totalImages": 7
+  "totalNotes": 12,
+  "totalImages": 13
 }
