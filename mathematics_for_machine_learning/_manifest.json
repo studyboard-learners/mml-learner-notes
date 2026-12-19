@@ -1,6 +1,6 @@
 {
   "title": "Mathematics for Machine Learning",
-  "publishedAt": 1797636317450,
+  "publishedAt": 1797663046458,
   "sections": [
     {
       "title": "📋 Overview",
@@ -63,6 +63,12 @@
       "imageCount": 0
     },
     {
+      "title": "3.2 Inner Products",
+      "path": "mathematics_for_machine_learning/32_inner_products.md",
+      "noteCount": 5,
+      "imageCount": 5
+    },
+    {
       "title": "1. Introduction and Motivation",
       "path": "mathematics_for_machine_learning/1_introduction_and_motivation.md",
       "noteCount": 6,
@@ -81,6 +87,6 @@
       "imageCount": 0
     }
   ],
-  "totalNotes": 59,
-  "totalImages": 35
+  "totalNotes": 64,
+  "totalImages": 40
 }
