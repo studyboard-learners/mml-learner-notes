@@ -1,6 +1,6 @@
 {
   "title": "Mathematics for Machine Learning",
-  "publishedAt": 1797664350340,
+  "publishedAt": 1797667120668,
   "sections": [
     {
       "title": "📋 Overview",
@@ -17,7 +17,7 @@
     {
       "title": "2.2 Matrices",
       "path": "mathematics_for_machine_learning/22_matrices.md",
-      "noteCount": 5,
+      "noteCount": 4,
       "imageCount": 3
     },
     {
@@ -99,6 +99,6 @@
       "imageCount": 1
     }
   ],
-  "totalNotes": 66,
+  "totalNotes": 65,
   "totalImages": 42
 }
