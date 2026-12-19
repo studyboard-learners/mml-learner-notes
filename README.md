@@ -2,7 +2,7 @@
 
 Test repo: a StudyBoard virtual learner publishes its notebook here at the end of each study day. Not a real person's notes.
 
-**`~84 notes` · `~61 screenshots` · `3 notebooks`**
+**`~90 notes` · `~66 screenshots` · `3 notebooks`**
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
@@ -37,15 +37,16 @@ Test repo: a StudyBoard virtual learner publishes its notebook here at the end o
 <a id="nb-introductory_statistics"></a>
 ### Introductory Statistics
 <!-- key: introductory_statistics -->
-`7 notes · 6 screenshots · 2 sections`
+`13 notes · 11 screenshots · 3 sections`
 
 <details open>
-<summary>📖 2 sections</summary>
+<summary>📖 3 sections</summary>
 
 | Section | Notes | Screenshots |
 |---|---:|---:|
 | [📋 Overview](introductory_statistics/_overview.md) | 1 | 1 |
 | [1.1 Definitions of Statistics, Probability, and Key Terms](introductory_statistics/11_definitions_of_statistics_probability_and_key_terms.md) | 6 | 5 |
+| [1.2 Data, Sampling, and Variation in Data and Sampling](introductory_statistics/12_data_sampling_and_variation_in_data_and_sampling.md) | 6 | 5 |
 
 </details>
 
