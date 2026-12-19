@@ -1,6 +1,6 @@
 {
   "title": "Mathematics for Machine Learning",
-  "publishedAt": 1797663046458,
+  "publishedAt": 1797664350340,
   "sections": [
     {
       "title": "📋 Overview",
@@ -65,7 +65,7 @@
     {
       "title": "3.2 Inner Products",
       "path": "mathematics_for_machine_learning/32_inner_products.md",
-      "noteCount": 5,
+      "noteCount": 6,
       "imageCount": 5
     },
     {
@@ -73,6 +73,12 @@
       "path": "mathematics_for_machine_learning/1_introduction_and_motivation.md",
       "noteCount": 6,
       "imageCount": 3
+    },
+    {
+      "title": "Definition 3.2 Bilinear Mappings",
+      "path": "mathematics_for_machine_learning/definition_32_bilinear_mappings.md",
+      "noteCount": 1,
+      "imageCount": 1
     },
     {
       "title": "Linear combination và nghiệm tầm thường",
@@ -85,8 +91,14 @@
       "path": "mathematics_for_machine_learning/nh_ngha_linearly_dependent_independent.md",
       "noteCount": 1,
       "imageCount": 0
+    },
+    {
+      "title": "Definition 3.2 Inner Products and Bilinear Mappings",
+      "path": "mathematics_for_machine_learning/definition_32_inner_products_and_bilinear_mappings.md",
+      "noteCount": 0,
+      "imageCount": 1
     }
   ],
-  "totalNotes": 64,
-  "totalImages": 40
+  "totalNotes": 66,
+  "totalImages": 42
 }
