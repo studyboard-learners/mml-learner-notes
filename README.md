@@ -4,7 +4,7 @@
 
 ---
 
-**`~10 notes` · `~10 screenshots` · `2 notebooks`**
+**`~15 notes` · `~14 screenshots` · `3 notebooks`**
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
@@ -12,7 +12,7 @@
 
 | Group | Notebooks |
 |:---|:---|
-| 📂 Notebooks | [Calculus Volume 1](#nb-calculus_volume_1)<br>[Mathematics for Machine Learning](#nb-mathematics_for_machine_learning) |
+| 📂 Notebooks | [Calculus Volume 1](#nb-calculus_volume_1)<br>[Introductory Statistics](#nb-introductory_statistics)<br>[Mathematics for Machine Learning](#nb-mathematics_for_machine_learning) |
 
 <!-- studyboard-toc:end -->
 
@@ -30,6 +30,23 @@
 |---|---:|---:|
 | [📋 Overview](calculus_volume_1/_overview.md) | 1 | 1 |
 | [1.1 Review of Functions](calculus_volume_1/11_review_of_functions.md) | 4 | 4 |
+
+</details>
+
+<sub>[↑ Back to navigation](#top-nav)</sub>
+
+<a id="nb-introductory_statistics"></a>
+### Introductory Statistics
+<!-- key: introductory_statistics -->
+`5 notes · 4 screenshots · 2 sections`
+
+<details open>
+<summary>📖 2 sections</summary>
+
+| Section | Notes | Screenshots |
+|---|---:|---:|
+| [📋 Overview](introductory_statistics/_overview.md) | 1 | 1 |
+| [1.1 Definitions of Statistics, Probability, and Key Terms](introductory_statistics/11_definitions_of_statistics_probability_and_key_terms.md) | 4 | 3 |
 
 </details>
 
