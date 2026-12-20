@@ -1,6 +1,6 @@
 {
   "title": "Calculus Volume 1",
-  "publishedAt": 1797734121606,
+  "publishedAt": 1797757856917,
   "sections": [
     {
       "title": "📋 Overview",
@@ -13,8 +13,14 @@
       "path": "calculus_volume_1/11_review_of_functions.md",
       "noteCount": 4,
       "imageCount": 4
+    },
+    {
+      "title": "1.2 Basic Classes of Functions",
+      "path": "calculus_volume_1/12_basic_classes_of_functions.md",
+      "noteCount": 3,
+      "imageCount": 2
     }
   ],
-  "totalNotes": 5,
-  "totalImages": 5
+  "totalNotes": 8,
+  "totalImages": 7
 }
