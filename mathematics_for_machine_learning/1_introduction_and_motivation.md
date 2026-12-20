@@ -78,10 +78,12 @@
 
 <p align="center"><kbd><img src="assets/9dnatmr3u6g.png" width="80%"></kbd></p>
 
-<p align="center"><kbd><img src="assets/by1uqv.png" width="80%"></kbd></p>
+<p align="center"><kbd><img src="assets/mo03fu4fxh.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Hiểu thế này: Part I là toán nền (linear algebra, analytic geometry, matrix decomposition, vector calculus, probability, optimization), Part II là bốn trụ cột: regression, dimensionality reduction, density estimation, classification. Ví dụ: gradient (Chapter 5) cho biết hướng đi lên đồi, dùng trong optimization (Chapter 7). Regression có nhãn y thuộc ℝ, còn dimensionality reduction và density estimation thì không có nhãn.
+>
+> Bổ sung (bài 2.1): hệ phương trình tuyến tính là điểm xuất phát của Chương 2, và sách nói linear regression (Chương 9) chính là giải một hệ như vậy khi nó không có nghiệm chính xác.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
