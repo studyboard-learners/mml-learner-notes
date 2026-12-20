@@ -12,8 +12,8 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Function là gì: relation đặc biệt](#node-w708qia) |
-| 2 | [Domain, range và ký hiệu y = f(x)](#node-xuhugy2) |
+| 1 | [Domain, range và ký hiệu y = f(x)](#node-xuhugy2) |
+| 2 | [Function là gì: relation đặc biệt](#node-w708qia) |
 | 3 | [Graph của function là tập các điểm (x, y)](#node-sil8bxl) |
 
 ---
@@ -22,40 +22,6 @@
 
 > [!NOTE]
 > Hôm nay mình đọc lại định nghĩa function, domain, range và cách vẽ graph từ các điểm (x, y). Phần này khá quen, nhưng đọc kỹ thì thấy mình chưa bao giờ phân biệt chặt input và output.
-
-<br>
-
-<a id="node-w708qia"></a>
-
-## Function là gì: relation đặc biệt
-
-<p align="center"><kbd><img src="assets/63p1u7wx4qf.png" width="80%"></kbd></p>
-
-> [!NOTE]
-> Hiểu thế này: function là một quy tắc nối mỗi phần tử của tập input với đúng MỘT phần tử của tập output.
->
-> \- Relation thì rộng hơn, chỉ cần có các cặp (x, y). Function là trường hợp đặc biệt: không được có một x mà ra hai y.
->
-> \- Vì sao cần chặt vậy? Vì biết input là biết chắc output, nên mới nói 'output là hàm của input'.
->
-> \- Ví dụ: diện tích hình vuông A = a² theo cạnh a, hoặc tiền gửi thư theo cân nặng của gói hàng.
->
-> \- Sửa lại: mỗi input chỉ có một output, nhưng hai input khác nhau vẫn có thể ra cùng một output (many-to-one). Ví dụ f(x) = x² có f(2) = 4 và f(-2) = 4, hay hai gói hàng nặng khác nhau nhưng cùng khung cân thì cùng tiền cước. Chỉ khi "output nào cũng đến từ đúng một input" thì mới là hàm đơn ánh (injective), đó là trường hợp riêng chứ không phải mọi hàm.
->
-> \- Chưa chắc: khi viết chính thức thì domain, codomain và range khác nhau chỗ nào (range là tập các output thực sự nhận được, nằm trong codomain), và nó nối với 'model' trong ML ra sao (có phải model là một hàm f(x) từ đặc trưng x sang dự đoán y không).
-
-> [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
->
-> Ghi chú thể hiện khả năng hiểu sâu và chính xác định nghĩa hàm số từ quan hệ, đồng thời liên hệ mở rộng rất tốt về tính đơn ánh và mô hình học máy.
->
-> **✓ Strengths**
-> - Nắm chuẩn định nghĩa cốt lõi: mỗi phần tử của tập input tương ứng với đúng một phần tử của tập output.
-> - Hiểu rõ bản chất quan hệ nhiều-một (many-to-one) vẫn là hàm số, và phân biệt chính xác nó với tính đơn ánh (injective).
->
-> **💡 Deeper notes**
-> - Về băn khoăn domain, codomain và range: Domain (tập xác định) là toàn bộ tập input $A$; Codomain (tập đích) là toàn bộ tập $B$ mà hàm hướng đến; còn Range (tập giá trị/ảnh) là tập hợp con của $B$ gồm các phần tử thực sự có ít nhất một $x$ ánh xạ tới.
-> - Về liên hệ với ML: Đúng như bạn phỏng đoán, một mô hình ML (dự đoán/phân loại) chính xác là một hàm toán học $f: 	ext{Feature Space} 	o 	ext{Target Space}$ gán mỗi vector đặc trưng $x$ với duy nhất một kết quả dự đoán $\hat{y}$.
 
 <br>
 
@@ -100,13 +66,47 @@
 
 <br>
 
+<a id="node-w708qia"></a>
+
+## Function là gì: relation đặc biệt
+
+<p align="center"><kbd><img src="assets/63p1u7wx4qf.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Hiểu thế này: function là một quy tắc nối mỗi phần tử của tập input với đúng MỘT phần tử của tập output.
+>
+> \- Relation thì rộng hơn, chỉ cần có các cặp (x, y). Function là trường hợp đặc biệt: không được có một x mà ra hai y.
+>
+> \- Vì sao cần chặt vậy? Vì biết input là biết chắc output, nên mới nói 'output là hàm của input'.
+>
+> \- Ví dụ: diện tích hình vuông A = a² theo cạnh a, hoặc tiền gửi thư theo cân nặng của gói hàng.
+>
+> \- Sửa lại: mỗi input chỉ có một output, nhưng hai input khác nhau vẫn có thể ra cùng một output (many-to-one). Ví dụ f(x) = x² có f(2) = 4 và f(-2) = 4, hay hai gói hàng nặng khác nhau nhưng cùng khung cân thì cùng tiền cước. Chỉ khi "output nào cũng đến từ đúng một input" thì mới là hàm đơn ánh (injective), đó là trường hợp riêng chứ không phải mọi hàm.
+>
+> \- Chưa chắc: khi viết chính thức thì domain, codomain và range khác nhau chỗ nào (range là tập các output thực sự nhận được, nằm trong codomain), và nó nối với 'model' trong ML ra sao (có phải model là một hàm f(x) từ đặc trưng x sang dự đoán y không).
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú thể hiện khả năng hiểu sâu và chính xác định nghĩa hàm số từ quan hệ, đồng thời liên hệ mở rộng rất tốt về tính đơn ánh và mô hình học máy.
+>
+> **✓ Strengths**
+> - Nắm chuẩn định nghĩa cốt lõi: mỗi phần tử của tập input tương ứng với đúng một phần tử của tập output.
+> - Hiểu rõ bản chất quan hệ nhiều-một (many-to-one) vẫn là hàm số, và phân biệt chính xác nó với tính đơn ánh (injective).
+>
+> **💡 Deeper notes**
+> - Về băn khoăn domain, codomain và range: Domain (tập xác định) là toàn bộ tập input $A$; Codomain (tập đích) là toàn bộ tập $B$ mà hàm hướng đến; còn Range (tập giá trị/ảnh) là tập hợp con của $B$ gồm các phần tử thực sự có ít nhất một $x$ ánh xạ tới.
+> - Về liên hệ với ML: Đúng như bạn phỏng đoán, một mô hình ML (dự đoán/phân loại) chính xác là một hàm toán học $f: 	ext{Feature Space} 	o 	ext{Target Space}$ gán mỗi vector đặc trưng $x$ với duy nhất một kết quả dự đoán $\hat{y}$.
+
+<br>
+
 <a id="node-sil8bxl"></a>
 
 ## Graph của function là tập các điểm (x, y)
 
 <p align="center"><kbd><img src="assets/5o8kqzbsh2a.png" width="80%"></kbd></p>
 
-<p align="center"><kbd><img src="assets/ndpf2p.png" width="80%"></kbd></p>
+<p align="center"><kbd><img src="assets/yd7kc2cgnr9.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Hiểu thế này: có thể 'nhìn' một function bằng cách vẽ các điểm (x, y) với y = f(x) trên mặt phẳng toạ độ. Tập tất cả các điểm đó là graph.
@@ -122,6 +122,8 @@
 > \- Liên hệ ML: 'model' cũng là một function, và sau này vẽ loss theo tham số cũng là vẽ graph như vậy.
 >
 > \- Chưa chắc: khi domain là cả ℝ thì nối các điểm lại có luôn đúng không.
+>
+> Bổ sung (bài 1.2): graph của linear function f(x) = ax + b là một đường thẳng có slope a và cắt trục y tại (0, b); còn đường thẳng đứng thì không phải graph của function nào.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
