@@ -4,7 +4,7 @@
 
 ---
 
-**`~19 notes` · `~18 screenshots` · `3 notebooks`**
+**`~22 notes` · `~20 screenshots` · `3 notebooks`**
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
@@ -21,15 +21,16 @@
 <a id="nb-calculus_volume_1"></a>
 ### Calculus Volume 1
 <!-- key: calculus_volume_1 -->
-`5 notes · 5 screenshots · 2 sections`
+`8 notes · 7 screenshots · 3 sections`
 
 <details open>
-<summary>📖 2 sections</summary>
+<summary>📖 3 sections</summary>
 
 | Section | Notes | Screenshots |
 |---|---:|---:|
 | [📋 Overview](calculus_volume_1/_overview.md) | 1 | 1 |
 | [1.1 Review of Functions](calculus_volume_1/11_review_of_functions.md) | 4 | 4 |
+| [1.2 Basic Classes of Functions](calculus_volume_1/12_basic_classes_of_functions.md) | 3 | 2 |
 
 </details>
 
