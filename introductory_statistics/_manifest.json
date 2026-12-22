@@ -1,6 +1,6 @@
 {
   "title": "Introductory Statistics",
-  "publishedAt": 1797738268904,
+  "publishedAt": 1797961581281,
   "sections": [
     {
       "title": "📋 Overview",
@@ -13,8 +13,14 @@
       "path": "introductory_statistics/11_definitions_of_statistics_probability_and_key_terms.md",
       "noteCount": 4,
       "imageCount": 3
+    },
+    {
+      "title": "1.2 Data, Sampling, and Variation in Data and Sampling",
+      "path": "introductory_statistics/12_data_sampling_and_variation_in_data_and_sampling.md",
+      "noteCount": 1,
+      "imageCount": 0
     }
   ],
-  "totalNotes": 5,
+  "totalNotes": 6,
   "totalImages": 4
 }
