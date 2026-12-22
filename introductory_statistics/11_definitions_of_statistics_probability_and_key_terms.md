@@ -12,8 +12,8 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Population, sample và vì sao phải lấy mẫu](#node-3ib5wgi) |
-| 2 | [Statistic và parameter: ước lượng và giá trị thật](#node-vrw0gvm) |
+| 1 | [Statistic và parameter: ước lượng và giá trị thật](#node-vrw0gvm) |
+| 2 | [Population, sample và vì sao phải lấy mẫu](#node-3ib5wgi) |
 | 3 | [Variable: numerical hay categorical, và data](#node-hcwubhf) |
 
 ---
@@ -22,6 +22,45 @@
 
 > [!NOTE]
 > Hôm nay mình bắt đầu cuốn Introductory Statistics: statistics là gì, probability là gì, và các thuật ngữ nền như population, sample, statistic, parameter, variable, data. Cảm giác ban đầu là nhiều từ na ná nhau, phải phân biệt cho kỹ.
+
+<br>
+
+<a id="node-vrw0gvm"></a>
+
+## Statistic và parameter: ước lượng và giá trị thật
+
+<p align="center"><kbd><img src="assets/ds0u4v8cpb8.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Hiểu thế này: statistic là con số tính từ sample, còn parameter là con số mô tả cả population.
+>
+> \- Statistic dùng để ước lượng parameter.
+>
+> \- Ví dụ sách: điểm trung bình của một lớp toán là statistic, điểm trung bình của mọi lớp toán là parameter.
+>
+> Ví dụ mình nghĩ: điểm trung bình của 30 bạn mình hỏi là statistic, điểm trung bình thật của cả trường là parameter, mà mình không bao giờ biết chắc.
+>
+> \- Câu hỏi chính của thống kê là statistic ước lượng parameter chính xác đến đâu. Điều đó phụ thuộc mẫu có đại diện (representative sample) không.
+>
+> Mình hiểu lại rồi: mẫu lớn không tự làm statistic bằng parameter. Nếu cách lấy mẫu bị lệch (bias) thì lấy nhiều đến đâu vẫn ước lượng sai, nên mẫu đại diện quan trọng hơn mẫu to. Còn với mẫu ngẫu nhiên thì statistic chỉ tiến gần parameter khi mẫu tăng và vẫn có sai số lấy mẫu (sampling error), chỉ khi khảo sát toàn bộ quần thể (census) mới đúng hẳn.
+>
+> \- Sách cũng nói ở inferential statistics ta quan tâm cả hai, và sau này dùng statistic để kiểm tra parameter đã cho.
+>
+> Liên hệ: giống như model ước lượng hàm thật từ dữ liệu, nhưng ở đây là ước lượng một con số.
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, nắm bắt chính xác và sâu sắc sự khác biệt giữa statistic và parameter cùng vai trò cốt lõi của tính đại diện trong mẫu.
+>
+> **✓ Strengths**
+> - Phân biệt chính xác giữa statistic (đặc trưng đo lường từ mẫu) và parameter (đặc trưng số học của toàn bộ tổng thể).
+> - Tư duy rất tốt về việc kích thước mẫu lớn không thể bù đắp cho độ lệch (bias) nếu mẫu không mang tính đại diện.
+> - Tự đưa ra ví dụ cá nhân chuẩn xác và có sự liên hệ trực giác tốt với tư duy mô hình hóa.
+>
+> **💡 Deeper notes**
+> - Trong thống kê cổ điển (Frequentist), parameter được xem là một hằng số cố định nhưng chưa biết, trong khi statistic là một biến ngẫu nhiên thay đổi theo từng mẫu được rút ra.
+> - Câu nói 'không bao giờ biết chắc' parameter là thực tế phổ biến trong nghiên cứu, dù về lý thuyết nếu thực hiện điều tra toàn diện (census) thì parameter có thể được tính chính xác hoàn toàn.
 
 <br>
 
@@ -65,45 +104,6 @@
 >
 > **💡 Deeper notes**
 > - Để một sample phản ánh đúng population, phương pháp chọn mẫu (sampling method như lấy mẫu ngẫu nhiên - random sampling) và cỡ mẫu (sample size) là yếu tố quyết định để tránh sai số chọn mẫu (sampling bias).
-
-<br>
-
-<a id="node-vrw0gvm"></a>
-
-## Statistic và parameter: ước lượng và giá trị thật
-
-<p align="center"><kbd><img src="assets/ds0u4v8cpb8.png" width="80%"></kbd></p>
-
-> [!NOTE]
-> Hiểu thế này: statistic là con số tính từ sample, còn parameter là con số mô tả cả population.
->
-> \- Statistic dùng để ước lượng parameter.
->
-> \- Ví dụ sách: điểm trung bình của một lớp toán là statistic, điểm trung bình của mọi lớp toán là parameter.
->
-> Ví dụ mình nghĩ: điểm trung bình của 30 bạn mình hỏi là statistic, điểm trung bình thật của cả trường là parameter, mà mình không bao giờ biết chắc.
->
-> \- Câu hỏi chính của thống kê là statistic ước lượng parameter chính xác đến đâu. Điều đó phụ thuộc mẫu có đại diện (representative sample) không.
->
-> Mình hiểu lại rồi: mẫu lớn không tự làm statistic bằng parameter. Nếu cách lấy mẫu bị lệch (bias) thì lấy nhiều đến đâu vẫn ước lượng sai, nên mẫu đại diện quan trọng hơn mẫu to. Còn với mẫu ngẫu nhiên thì statistic chỉ tiến gần parameter khi mẫu tăng và vẫn có sai số lấy mẫu (sampling error), chỉ khi khảo sát toàn bộ quần thể (census) mới đúng hẳn.
->
-> \- Sách cũng nói ở inferential statistics ta quan tâm cả hai, và sau này dùng statistic để kiểm tra parameter đã cho.
->
-> Liên hệ: giống như model ước lượng hàm thật từ dữ liệu, nhưng ở đây là ước lượng một con số.
-
-> [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
->
-> Ghi chú rất xuất sắc, nắm bắt chính xác và sâu sắc sự khác biệt giữa statistic và parameter cùng vai trò cốt lõi của tính đại diện trong mẫu.
->
-> **✓ Strengths**
-> - Phân biệt chính xác giữa statistic (đặc trưng đo lường từ mẫu) và parameter (đặc trưng số học của toàn bộ tổng thể).
-> - Tư duy rất tốt về việc kích thước mẫu lớn không thể bù đắp cho độ lệch (bias) nếu mẫu không mang tính đại diện.
-> - Tự đưa ra ví dụ cá nhân chuẩn xác và có sự liên hệ trực giác tốt với tư duy mô hình hóa.
->
-> **💡 Deeper notes**
-> - Trong thống kê cổ điển (Frequentist), parameter được xem là một hằng số cố định nhưng chưa biết, trong khi statistic là một biến ngẫu nhiên thay đổi theo từng mẫu được rút ra.
-> - Câu nói 'không bao giờ biết chắc' parameter là thực tế phổ biến trong nghiên cứu, dù về lý thuyết nếu thực hiện điều tra toàn diện (census) thì parameter có thể được tính chính xác hoàn toàn.
 
 <br>
 
