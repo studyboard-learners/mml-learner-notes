@@ -47,6 +47,8 @@
 > \- Sách cũng nói ở inferential statistics ta quan tâm cả hai, và sau này dùng statistic để kiểm tra parameter đã cho.
 >
 > Liên hệ: giống như model ước lượng hàm thật từ dữ liệu, nhưng ở đây là ước lượng một con số.
+>
+> Bổ sung (bài 1.2): statistic tính từ sample chỉ tốt khi sample đại diện, nên cách lấy mẫu (simple random, stratified, cluster, systematic) quyết định statistic có gần parameter hay không.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -61,6 +63,8 @@
 > **💡 Deeper notes**
 > - Trong thống kê cổ điển (Frequentist), parameter được xem là một hằng số cố định nhưng chưa biết, trong khi statistic là một biến ngẫu nhiên thay đổi theo từng mẫu được rút ra.
 > - Câu nói 'không bao giờ biết chắc' parameter là thực tế phổ biến trong nghiên cứu, dù về lý thuyết nếu thực hiện điều tra toàn diện (census) thì parameter có thể được tính chính xác hoàn toàn.
+
+**🔗 See also:** [Stratified, cluster và systematic sample](./12_data_sampling_and_variation_in_data_and_sampling.md#node-bqczowe)
 
 <br>
 
@@ -104,6 +108,8 @@
 >
 > **💡 Deeper notes**
 > - Để một sample phản ánh đúng population, phương pháp chọn mẫu (sampling method như lấy mẫu ngẫu nhiên - random sampling) và cỡ mẫu (sample size) là yếu tố quyết định để tránh sai số chọn mẫu (sampling bias).
+
+**🔗 See also:** [Sample và simple random sample](./12_data_sampling_and_variation_in_data_and_sampling.md#node-pb1ifal)
 
 <br>
 
