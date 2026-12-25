@@ -12,9 +12,9 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Dạng tổng quát và ví dụ vô nghiệm](#node-atn9br6) |
-| 2 | [Nghiệm duy nhất và nghiệm tự do](#node-e8p1lrd) |
-| 3 | [Nhìn hình học: nghiệm là giao của các đường](#node-wz4kfb1) |
+| 1 | [Nghiệm duy nhất và nghiệm tự do](#node-e8p1lrd) |
+| 2 | [Nhìn hình học: nghiệm là giao của các đường](#node-wz4kfb1) |
+| 3 | [Dạng tổng quát và ví dụ vô nghiệm](#node-atn9br6) |
 
 ---
 
@@ -34,42 +34,6 @@
 >
 > **💡 Deeper notes**
 > - Góc nhìn 'giao của các đường thẳng' áp dụng trực tiếp cho hệ 2 ẩn trong không gian 2D; khi mở rộng lên n ẩn (n > 2), mỗi phương trình đại diện cho một siêu phẳng (hyperplane) trong không gian n chiều.
-
-<br>
-
-<a id="node-atn9br6"></a>
-
-## Dạng tổng quát và ví dụ vô nghiệm
-
-<p align="center"><kbd><img src="assets/feka1ymy7vc.png" width="80%"></kbd></p>
-
-> [!NOTE]
-> Hiểu thế này: sách mở đầu bằng bài toán nhà máy, có n sản phẩm và m loại nguyên liệu.
->
-> \- aij là số đơn vị nguyên liệu Ri cần để làm một đơn vị sản phẩm Nj, còn bi là lượng nguyên liệu Ri đang có.
->
-> \- Nếu làm xj đơn vị mỗi sản phẩm thì tổng nguyên liệu Ri dùng hết là ai1x1 + ... + ainxn, và phải bằng bi. Có m nguyên liệu thì có m phương trình như vậy, ghép lại thành hệ (2.3).
->
-> \- x1, ..., xn là các ẩn (unknowns). Mỗi bộ n số (x1, ..., xn) thoả mãn cả m phương trình cùng lúc gọi là một solution.
->
-> \- Ví dụ 2.2 đầu tiên: cộng phương trình (1) và (2) ra 2x1 + 3x3 = 5, mà phương trình (3) lại nói 2x1 + 3x3 = 1. Hai điều này mâu thuẫn nên hệ vô nghiệm.
->
-> Ví dụ mình tự nghĩ: một quán làm bánh cần 2 trứng cho bánh A, 1 trứng cho bánh B, mà chỉ có 5 trứng và còn đòi 'đúng 7 trứng' thì không có cách nào.
->
-> Mình chưa chắc: vô nghiệm nghĩa là 'không có kế hoạch sản xuất nào dùng hết nguyên liệu', chứ không phải là bài toán sai, đúng không?
-
-> [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
->
-> Ghi chú rất xuất sắc, nắm chắc cả ý nghĩa thực tế lẫn biểu diễn toán học của hệ phương trình tuyến tính và ví dụ vô nghiệm.
->
-> **✓ Strengths**
-> - Diễn giải trực quan và chính xác ý nghĩa các chỉ số $a_{ij}$, ẩn $x_j$ và vế phải $b_i$ từ mô hình sản xuất.
-> - Hiểu chuẩn xác cơ chế vô nghiệm qua việc cộng đại số hai phương trình để chỉ ra mâu thuẫn trong Ví dụ 2.2.
-> - Phần tự vấn về ý nghĩa của 'vô nghiệm' rất chính xác: về mặt toán học và thực tế, vô nghiệm nghĩa là không tồn tại bộ giá trị nào đồng thời thỏa mãn các điều kiện đặt ra, hoàn toàn không phải bài toán bị sai.
->
-> **💡 Deeper notes**
-> - Trong mô hình thực tế, số lượng sản phẩm thường cần điều kiện không âm ($x_j \ge 0$), nhưng về mặt đại số tuyến tính tổng quát, nghiệm $(x_1, \dots, x_n)$ được xét trên toàn bộ không gian $\mathbb{R}^n$ (có thể nhận giá trị âm).
 
 <br>
 
@@ -151,6 +115,46 @@
 >
 > **💡 Deeper notes**
 > - Về thắc mắc hồi quy tuyến tính: Khi một hệ có nhiều phương trình hơn số ẩn (overdetermined) và các đường/mặt phẳng không đồng quy (hệ vô nghiệm), ta không thể tìm được nghiệm chính xác. Hồi quy tuyến tính (least squares) sẽ tìm một điểm sao cho tổng bình phương khoảng cách sai số đến các phương trình là nhỏ nhất.
+
+<br>
+
+<a id="node-atn9br6"></a>
+
+## Dạng tổng quát và ví dụ vô nghiệm
+
+<p align="center"><kbd><img src="assets/feka1ymy7vc.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Hiểu thế này: sách mở đầu bằng bài toán nhà máy, có n sản phẩm và m loại nguyên liệu.
+>
+> \- aij là số đơn vị nguyên liệu Ri cần để làm một đơn vị sản phẩm Nj, còn bi là lượng nguyên liệu Ri đang có.
+>
+> \- Nếu làm xj đơn vị mỗi sản phẩm thì tổng nguyên liệu Ri dùng hết là ai1x1 + ... + ainxn, và phải bằng bi. Có m nguyên liệu thì có m phương trình như vậy, ghép lại thành hệ (2.3).
+>
+> \- x1, ..., xn là các ẩn (unknowns). Mỗi bộ n số (x1, ..., xn) thoả mãn cả m phương trình cùng lúc gọi là một solution.
+>
+> \- Ví dụ 2.2 đầu tiên: cộng phương trình (1) và (2) ra 2x1 + 3x3 = 5, mà phương trình (3) lại nói 2x1 + 3x3 = 1. Hai điều này mâu thuẫn nên hệ vô nghiệm.
+>
+> Ví dụ mình tự nghĩ: một quán làm bánh cần 2 trứng cho bánh A, 1 trứng cho bánh B, mà chỉ có 5 trứng và còn đòi 'đúng 7 trứng' thì không có cách nào.
+>
+> Mình chưa chắc: vô nghiệm nghĩa là 'không có kế hoạch sản xuất nào dùng hết nguyên liệu', chứ không phải là bài toán sai, đúng không?
+>
+> Bổ sung (bài 2.2): cả hệ m phương trình n ẩn có thể viết gọn thành một phép nhân ma trận, với ma trận hệ số cỡ m×n nhân vector ẩn cỡ n×1 bằng vector vế phải.
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, nắm chắc cả ý nghĩa thực tế lẫn biểu diễn toán học của hệ phương trình tuyến tính và ví dụ vô nghiệm.
+>
+> **✓ Strengths**
+> - Diễn giải trực quan và chính xác ý nghĩa các chỉ số $a_{ij}$, ẩn $x_j$ và vế phải $b_i$ từ mô hình sản xuất.
+> - Hiểu chuẩn xác cơ chế vô nghiệm qua việc cộng đại số hai phương trình để chỉ ra mâu thuẫn trong Ví dụ 2.2.
+> - Phần tự vấn về ý nghĩa của 'vô nghiệm' rất chính xác: về mặt toán học và thực tế, vô nghiệm nghĩa là không tồn tại bộ giá trị nào đồng thời thỏa mãn các điều kiện đặt ra, hoàn toàn không phải bài toán bị sai.
+>
+> **💡 Deeper notes**
+> - Trong mô hình thực tế, số lượng sản phẩm thường cần điều kiện không âm ($x_j \ge 0$), nhưng về mặt đại số tuyến tính tổng quát, nghiệm $(x_1, \dots, x_n)$ được xét trên toàn bộ không gian $\mathbb{R}^n$ (có thể nhận giá trị âm).
+
+**🔗 See also:** [Điều kiện để nhân hai ma trận](./22_matrices.md#node-kl0zh9u)
 
 <br>
 
