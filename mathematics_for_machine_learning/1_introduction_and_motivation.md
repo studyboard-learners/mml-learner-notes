@@ -46,6 +46,8 @@
 > **💡 Deeper notes**
 > - Trong toán học và học máy, vector đặc trưng thường được quy ước mặc định là vector cột (column vector) thay vì vector hàng trừ khi có chú thích chuyển vị.
 
+**🔗 See also:** [Sinh số ngẫu nhiên để chọn mẫu *(Introductory Statistics)*](../introductory_statistics/12_data_sampling_and_variation_in_data_and_sampling.md#node-ofhybrn) · [Matrix, phép cộng và phép nhân](./22_matrices.md#node-f676v16)
+
 <br>
 
 <a id="node-urs7k20"></a>
