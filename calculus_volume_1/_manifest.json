@@ -1,6 +1,6 @@
 {
   "title": "Calculus Volume 1",
-  "publishedAt": 1797757856917,
+  "publishedAt": 1798276335452,
   "sections": [
     {
       "title": "📋 Overview",
@@ -19,8 +19,14 @@
       "path": "calculus_volume_1/12_basic_classes_of_functions.md",
       "noteCount": 3,
       "imageCount": 2
+    },
+    {
+      "title": "1.3 Trigonometric Functions",
+      "path": "calculus_volume_1/13_trigonometric_functions.md",
+      "noteCount": 4,
+      "imageCount": 4
     }
   ],
-  "totalNotes": 8,
-  "totalImages": 7
+  "totalNotes": 12,
+  "totalImages": 11
 }
