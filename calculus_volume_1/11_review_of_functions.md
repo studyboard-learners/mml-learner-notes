@@ -43,6 +43,8 @@
 > \- Mình tự nghĩ ví dụ: g(x) = x + 1 với domain ℝ thì range cũng là ℝ, còn f(x) = x² thì không.
 >
 > \- Chưa chắc: khi bài chỉ cho công thức mà không nói domain thì phải tự tìm domain thế nào, mình sẽ đọc tiếp.
+>
+> Bổ sung (bài 1.3): sin và cos là function có domain là mọi góc, còn tan có domain phải bỏ các góc làm cosθ = 0, vì khi đó x = 0 và y/x không xác định.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
@@ -98,6 +100,8 @@
 > - Về băn khoăn domain, codomain và range: Domain (tập xác định) là toàn bộ tập input $A$; Codomain (tập đích) là toàn bộ tập $B$ mà hàm hướng đến; còn Range (tập giá trị/ảnh) là tập hợp con của $B$ gồm các phần tử thực sự có ít nhất một $x$ ánh xạ tới.
 > - Về liên hệ với ML: Đúng như bạn phỏng đoán, một mô hình ML (dự đoán/phân loại) chính xác là một hàm toán học $f: 	ext{Feature Space} 	o 	ext{Target Space}$ gán mỗi vector đặc trưng $x$ với duy nhất một kết quả dự đoán $\hat{y}$.
 
+**🔗 See also:** [Matrix, phép cộng và phép nhân *(Mathematics for Machine Learning)*](../mathematics_for_machine_learning/22_matrices.md#node-f676v16)
+
 <br>
 
 <a id="node-sil8bxl"></a>
@@ -137,6 +141,8 @@
 >
 > **💡 Deeper notes**
 > - Về thắc mắc khi tập xác định là ℝ: Chỉ khi hàm số có tính chất liên tục thì đồ thị mới là một đường liền nét; nếu hàm số bị gián đoạn hoặc đứt gãy, việc tùy tiện nối các điểm rời rạc lại với nhau sẽ không chính xác.
+
+**🔗 See also:** [Radian: đo góc bằng độ dài cung](./13_trigonometric_functions.md#node-b7lopl6)
 
 <br>
 
