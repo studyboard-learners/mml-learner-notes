@@ -109,7 +109,7 @@
 > **💡 Deeper notes**
 > - Để một sample phản ánh đúng population, phương pháp chọn mẫu (sampling method như lấy mẫu ngẫu nhiên - random sampling) và cỡ mẫu (sample size) là yếu tố quyết định để tránh sai số chọn mẫu (sampling bias).
 
-**🔗 See also:** [Sample và simple random sample](./12_data_sampling_and_variation_in_data_and_sampling.md#node-pb1ifal)
+**🔗 See also:** [Sample và simple random sample](./12_data_sampling_and_variation_in_data_and_sampling.md#node-pb1ifal) · [Frequency, relative và cumulative relative frequency](./13_frequency_frequency_tables_and_levels_of_measurement.md#node-guqb2xc)
 
 <br>
 
@@ -135,6 +135,8 @@
 > \- Data là các giá trị thực của variable, có thể là số hoặc chữ, còn datum là một giá trị đơn lẻ.
 >
 > Chỗ mình còn chưa chắc: variable là một giá trị hay là cả quy tắc đo, vì sách viết X là điểm của MỘT sinh viên. Mình nghĩ data là các giá trị X nhận được qua nhiều sinh viên.
+>
+> Bổ sung (bài 1.3): categorical data tương ứng với nominal và ordinal, còn numerical data thuộc interval hoặc ratio, nên loại variable quyết định phép thống kê nào dùng được.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -148,6 +150,8 @@
 >
 > **💡 Deeper notes**
 > - Về băn khoăn của bạn: Biến số (variable) thực chất là một đặc trưng/hàm đo lường gán một giá trị cho từng phần tử trong tổng thể (chứ không phải một giá trị cố định duy nhất). Cụm từ 'điểm của một sinh viên' mang tính đại diện; khi thu thập giá trị của biến số đó trên nhiều sinh viên, tập hợp các kết quả đó chính là data.
+
+**🔗 See also:** [Nominal và ordinal: thang đo không tính được](./13_frequency_frequency_tables_and_levels_of_measurement.md#node-27i97hi)
 
 <br>
 
