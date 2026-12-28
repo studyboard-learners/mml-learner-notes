@@ -4,7 +4,7 @@
 
 ---
 
-**`~32 notes` · `~27 screenshots` · `3 notebooks`**
+**`~36 notes` · `~30 screenshots` · `3 notebooks`**
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
@@ -59,16 +59,17 @@
 <a id="nb-mathematics_for_machine_learning"></a>
 ### Mathematics for Machine Learning
 <!-- key: mathematics_for_machine_learning -->
-`13 notes · 12 screenshots · 4 sections`
+`17 notes · 15 screenshots · 5 sections`
 
 <details open>
-<summary>📖 4 sections</summary>
+<summary>📖 5 sections</summary>
 
 | Section | Notes | Screenshots |
 |---|---:|---:|
 | [📋 Overview](mathematics_for_machine_learning/_overview.md) | 1 | 1 |
 | [2.1 Systems of Linear Equations](mathematics_for_machine_learning/21_systems_of_linear_equations.md) | 4 | 4 |
 | [2.2 Matrices](mathematics_for_machine_learning/22_matrices.md) | 4 | 3 |
+| [2.3 Solving Systems of Linear Equations](mathematics_for_machine_learning/23_solving_systems_of_linear_equations.md) | 4 | 3 |
 | [1 Introduction and Motivation](mathematics_for_machine_learning/1_introduction_and_motivation.md) | 4 | 4 |
 
 </details>
