@@ -1,6 +1,6 @@
 {
   "title": "Mathematics for Machine Learning",
-  "publishedAt": 1798190019793,
+  "publishedAt": 1798449334374,
   "sections": [
     {
       "title": "📋 Overview",
@@ -21,12 +21,18 @@
       "imageCount": 3
     },
     {
+      "title": "2.3 Solving Systems of Linear Equations",
+      "path": "mathematics_for_machine_learning/23_solving_systems_of_linear_equations.md",
+      "noteCount": 4,
+      "imageCount": 3
+    },
+    {
       "title": "1 Introduction and Motivation",
       "path": "mathematics_for_machine_learning/1_introduction_and_motivation.md",
       "noteCount": 4,
       "imageCount": 4
     }
   ],
-  "totalNotes": 13,
-  "totalImages": 12
+  "totalNotes": 17,
+  "totalImages": 15
 }
