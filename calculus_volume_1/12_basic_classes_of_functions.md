@@ -105,5 +105,7 @@
 > **💡 Deeper notes**
 > - Khi xét công thức định nghĩa hệ số góc ban đầu m = (y - y1)/(x - x1), điều kiện mẫu số x khác x1 là bắt buộc; việc nhân chéo sang dạng point-slope y - y1 = m(x - x1) giúp phương trình bao hàm được cả chính điểm (x1, y1).
 
+**🔗 See also:** [Minus-1 trick và ý tưởng tìm nghịch đảo *(Mathematics for Machine Learning)*](../mathematics_for_machine_learning/23_solving_systems_of_linear_equations.md#node-eay8wa7)
+
 <br>
 
