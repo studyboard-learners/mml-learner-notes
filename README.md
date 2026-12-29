@@ -4,7 +4,7 @@
 
 ---
 
-**`~36 notes` · `~30 screenshots` · `3 notebooks`**
+**`~40 notes` · `~34 screenshots` · `3 notebooks`**
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
@@ -21,10 +21,10 @@
 <a id="nb-calculus_volume_1"></a>
 ### Calculus Volume 1
 <!-- key: calculus_volume_1 -->
-`12 notes · 11 screenshots · 4 sections`
+`16 notes · 15 screenshots · 5 sections`
 
 <details open>
-<summary>📖 4 sections</summary>
+<summary>📖 5 sections</summary>
 
 | Section | Notes | Screenshots |
 |---|---:|---:|
@@ -32,6 +32,7 @@
 | [1.1 Review of Functions](calculus_volume_1/11_review_of_functions.md) | 4 | 4 |
 | [1.2 Basic Classes of Functions](calculus_volume_1/12_basic_classes_of_functions.md) | 3 | 2 |
 | [1.3 Trigonometric Functions](calculus_volume_1/13_trigonometric_functions.md) | 4 | 4 |
+| [1.4 Inverse Functions](calculus_volume_1/14_inverse_functions.md) | 4 | 4 |
 
 </details>
 
